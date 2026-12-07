@@ -12,7 +12,7 @@ research_interests:
   - LLM for Security
   - Program Analysis
   - Web Security
-repository               : "1TreeForest/1TreeForest.github.io"
+# repository               : "1TreeForest/1TreeForest.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -41,7 +41,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "1TreeForest"
+  # github           : "1TreeForest"
   google_plus      :
   keybase          :
   instagram        :
