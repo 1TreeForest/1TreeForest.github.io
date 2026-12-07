@@ -66,9 +66,9 @@ My research interests include LLM for Security, Program Analysis, and Web Securi
 - *2025.05* IEEE S&P 2025 Student Travel Grant
 - *2022.12* National Scholarship (2021-2022)
 - *2022.01* Chinese Modern Scientist Scholarship
+- *2022.09* Outstanding Graduate
 - *2022.08* The First Prize in National College Student Cyber Science and Engineering Contest
 - *2022.08* Innovation and Entrepreneurship Award
-- *2022.09* Outstanding Graduate
 - *2021.12* National Scholarship (2020-2021)
 
 # 📖 Education
