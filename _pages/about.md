@@ -76,6 +76,8 @@ My research interests include LLM for Security, Program Analysis, and Web Securi
 - *2018.09 - 2023.06*, B.Eng. in Cyber Science and Engineering, Sichuan University.
 
 # 💻 Services
+**Journal Reviewer:** IEEE Transactions on Software Engineering (2026)
+
 **Conference External Reviewer:**
 <br>The Web Conference (2024, 2025, 2026)
 <br>ACM CCS (2023, 2024, 2025)
